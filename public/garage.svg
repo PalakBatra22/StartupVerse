@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 410">
+<defs>
+<g id="pot"><path fill="#e57857" d="M-16 0h32l-5 25h-22z"/><ellipse rx="16" ry="7" fill="#763f48"/><path fill="#308778" d="M0 0Q-48-30-32-46Q-9-44 0 0M0 0Q-15-67 3-70Q17-60 0 0"/><path fill="#65ba74" d="M0 0Q8-57 32-47Q42-30 0 0"/></g>
+<g id="box"><path fill="#df9355" d="M0 0l40 20v38l-40-20z"/><path fill="#ac603f" d="M40 20L80 0v38L40 58z"/><path fill="#ffc480" d="M0 0l40-20L80 0 40 20z"/><path stroke="#ffe5af" stroke-width="9" fill="none" d="M20-10l40 20v17"/></g>
+</defs>
+<path fill="#71304a" d="M8 259L250 140 492 259 250 390z"/>
+<path fill="#48233b" d="M20 230l230 100 230-100v22L250 370 20 252z"/>
+<path fill="#ffc481" d="M20 230L250 115 480 230 250 348z"/>
+<path fill="#9d4952" d="M20 230V126L250 11l230 115v104L250 115z"/>
+<path fill="#e68b69" d="M30 225v-95L250 20v95z"/>
+<path fill="#ffd895" d="M250 20l220 110v95L250 115z"/>
+<g transform="matrix(1 -.5 0 1 103 111)" stroke="white" stroke-width="7"><rect width="115" height="70" fill="#ffb13f"/><path d="M57 0v70M0 35h115"/></g>
+<g transform="matrix(1 .5 0 1 320 78)"><rect width="90" height="60" fill="#393459"/><path d="M12 46L32 26 47 33 77 10" stroke="#ffae64" stroke-width="6" fill="none"/></g>
+<path fill="#faab88" d="M121 234l124-62 125 62-125 63z"/>
+<use href="#pot" x="74" y="208"/>
+<use href="#box" x="354" y="214"/><use href="#box" x="350" y="174"/>
+<path stroke="#524267" stroke-width="10" d="M115 184v52M237 124v58M188 217v50M303 157v52"/>
+<path fill="#bf7151" d="M105 172l80 40 130-65v14l-130 65-80-40z"/>
+<path fill="#ffbf79" d="M105 172l130-65 80 40-130 65z"/>
+<path stroke="#423955" stroke-width="9" d="M197 144v22"/>
+<g transform="matrix(1 -.5 0 1 154 108)"><rect width="86" height="57" rx="5" fill="#383353"/><rect x="6" y="6" width="74" height="44" fill="#623454"/><path d="M17 18h34M17 28h51M17 38h21" stroke="#ffd773" stroke-width="4"/></g>
+<path fill="white" d="M187 182l54-27 18 9-54 27z"/>
+<path stroke="#363451" stroke-width="8" d="M266 225v39m-24 11 48-22m-48 0 48 22"/>
+<rect x="228" y="201" width="71" height="37" rx="18" fill="#822b42"/>
+<path fill="#d84640" d="M252 233v-46q0-11 10-16l39-19q12-6 12 10v44q0 9-10 14l-39 20q-12 5-12-7"/>
+<use href="#pot" x="151" y="270"/>
+</svg>
