@@ -36,7 +36,7 @@ export function App() {
         )}
       </header>
       <main>
-        {c && <Office key={c.month} company={c} />}
+        <Office key={c?.month ?? -1} company={c} />
         {c ? (
           <MonthlyPlan
             company={c}
